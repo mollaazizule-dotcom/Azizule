@@ -1,0 +1,10 @@
+aiogram
+aiohttp
+httpx
+requests
+curl_cffi
+cachetools
+urllib3
+beautifulsoup4
+lxml
+tls_client
